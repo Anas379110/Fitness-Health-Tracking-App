@@ -1,7 +1,6 @@
 # Health & Fitness Tracking Application
 **Health & Fitness Tracking Application** · Category: Mobile (Flutter)
 
-> This project is private to a specific company/client, and the source code is not published.
 > The source code is not published in this repository.
 
 ## Project Overview
