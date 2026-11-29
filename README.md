@@ -2,7 +2,7 @@
 **Health & Fitness Tracking Application** · Category: Mobile (Flutter)
 
 > This project is private to a specific company/client, and the source code is not published.
-> Private client work — the source code is not public.
+> The source code is not published in this repository.
 
 ## Project Overview
 A comprehensive fitness application with Google Fit / Apple HealthKit integration.
